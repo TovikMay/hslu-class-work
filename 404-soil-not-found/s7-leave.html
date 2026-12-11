@@ -30,9 +30,11 @@ a{color:#14171A;text-decoration:none}a:hover{color:#000}
 <div><a href="index.html" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; font-size: 13px; font-weight: 600; box-sizing: border-box; background: #FFFFFF; color: #14171A; border: 1px solid #D5DAE0">↺ Start again</a></div>
 </div>
 </div>
+<nav aria-label="Screen navigation" data-nav="1" style="position: absolute; right: 16px; bottom: 8px; display: flex; gap: 8px; z-index: 50"><a href="s6-people.html" data-back="1" aria-label="Back" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 32px; padding: 0 14px; border-radius: 16px; font-size: 13px; font-weight: 600; box-sizing: border-box; box-shadow: 0 2px 8px rgba(20,23,26,0.12); background: #FFFFFF; color: #14171A; border: 1px solid #D5DAE0">← Back</a><a href="index.html" aria-label="Start again" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 32px; padding: 0 14px; border-radius: 16px; font-size: 13px; font-weight: 600; box-sizing: border-box; box-shadow: 0 2px 8px rgba(20,23,26,0.12); background: #14171A; color: #F4F6F8">Start again →</a></nav>
 </div>
 </div>
 <script>(function(){var f=document.getElementById("fit");function s(){var k=Math.min(innerWidth/960,innerHeight/540);f.style.transform="translate(-50%,-50%) scale("+k+")"}addEventListener("resize",s);s()})();</script>
 <script>(function(){var t;function r(){clearTimeout(t);t=setTimeout(function(){location.href="index.html"},60000)}["pointerdown","keydown","mousemove","touchstart"].forEach(function(e){addEventListener(e,r,{passive:true})});r()})();</script>
+<script>document.querySelectorAll('a[data-back]').forEach(function(a){a.addEventListener('click',function(e){if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}})});</script>
 </body>
 </html>

@@ -27,5 +27,6 @@ a{color:#14171A;text-decoration:none}a:hover{color:#000}
 </div>
 <script>(function(){var f=document.getElementById("fit");function s(){var k=Math.min(innerWidth/960,innerHeight/540);f.style.transform="translate(-50%,-50%) scale("+k+")"}addEventListener("resize",s);s()})();</script>
 
+<script>document.querySelectorAll('a[data-back]').forEach(function(a){a.addEventListener('click',function(e){if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}})});</script>
 </body>
 </html>
