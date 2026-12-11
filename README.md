@@ -11,4 +11,4 @@ Answers and soil checks are saved on each visitor's own device only.
 
 ## Urban Glitches: 404 Soil Not Found
 
-- **404 Soil Not Found** (clickable exhibit prototype, light screens S0–S7): `/404-soil-not-found/`. Sealed soil in Lucerne–Emmenbrücke on a real municipal map; red spots = sealed ground (flood, runoff, heat), green spots = family gardens. Screens return to the start after 60 seconds without a touch.
+- **404 Soil Not Found** (information website, English + German): `/404-soil-not-found/`. Sealed soil in Lucerne–Emmenbrücke on a real municipal map: red spots = sealed ground (flood, runoff, heat), green spots = family gardens. Pages: Map, What’s missing, When it rains, Repair, Take part, About. Add `?kiosk` for the exhibit laptop (returns home after 60 s idle).
