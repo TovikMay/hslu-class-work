@@ -8,3 +8,7 @@ Class work by May Namatovu Mwagale, HSLU, Designing for Future Summers (2026).
 - **SWT Dry areas**: `/dry-areas/`. Tap a Lucerne landscape to see soil, water, plants, heat and rising water, today and in a +3 °C world.
 
 Answers and soil checks are saved on each visitor's own device only.
+
+## Urban Glitches: 404 Soil Not Found
+
+- **404 Soil Not Found** (clickable exhibit prototype, light screens S0–S7): `/404-soil-not-found/`. Sealed soil in Lucerne–Emmenbrücke on a real municipal map; red spots = sealed ground (flood, runoff, heat), green spots = family gardens. Screens return to the start after 60 seconds without a touch.
